@@ -40,3 +40,12 @@ footer{background:#06111a;padding:55px 5vw 24px}.footer-grid{max-width:var(--max
  .hero{min-height:670px;background-position:63% center}.hero-shade{background:linear-gradient(180deg,rgba(2,13,23,.40),rgba(2,13,23,.92) 60%,rgba(2,13,23,.98))}.hero-inner{margin:0;padding:250px 22px 48px;width:auto}.hero-logo{width:74px;height:74px}h1{font-size:54px}
  .proof-bar{grid-template-columns:1fr 1fr}.audience-grid,.card-grid,.story-grid,.package-grid{grid-template-columns:1fr}.feature-split,.local-banner,.form-wrap{grid-template-columns:1fr}.local-banner-art img{height:390px}.profile-row{grid-template-columns:1fr}.profile-thumb{height:220px}.process{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-grid{grid-template-columns:1fr}.fineprint{flex-direction:column}
 }
+
+.county-strip{background:#071725;padding:44px 5vw}.counties{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:18px 0}.counties li{border:1px solid rgba(255,255,255,.28);padding:10px 16px;font-weight:900;text-transform:uppercase;letter-spacing:.05em;font-size:13px}.county-strip p{color:#c3cbd0}
+.footer-counties{color:#9eabb4;font-size:13px}.cta-row.center{justify-content:center}.button.dark{background:#0a1c2c;border-color:#0a1c2c}.button.dark-outline{border-color:#111;color:#111}.callout-sub{font-size:19px;font-weight:700;margin:-8px auto 6px;max-width:700px}
+.contact-card a{color:#0c3e70;font-weight:800}.contact-card .button{color:#fff}.contact-card .button.dark-outline{color:#111}
+@media(max-width:850px){
+ .hero{min-height:auto}.hero-inner{padding:170px 20px 42px}h1{font-size:46px}.section{padding:56px 20px}.page-hero{padding:70px 20px 50px;min-height:300px}
+ .cta-row .button{flex:1 1 100%;min-height:50px;text-align:center}.counties li{flex:1 1 30%;text-align:center;padding:10px 6px}
+ .contact-card{padding:24px 20px}.callout{padding:52px 20px}video{max-height:65vh}
+}
